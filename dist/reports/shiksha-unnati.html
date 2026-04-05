@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Shiksha Unnati — Programme Report</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Inter',sans-serif;background:#f5f5f0;color:#1a1a2e}
+.cover{background:linear-gradient(135deg,#3d1a78 0%,#6a2faf 60%,#3d1a78 100%);min-height:100vh;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:60px 40px;position:relative;overflow:hidden}
+.tricolor-bar{height:8px;background:linear-gradient(90deg,#FF9933 33.3%,#fff 33.3% 66.6%,#138808 66.6%);width:200px;margin:0 auto 30px;border-radius:4px}
+.cover-badge{background:rgba(255,255,255,0.1);border:1px solid rgba(255,255,255,0.3);color:#fff;font-size:13px;font-weight:600;letter-spacing:2px;padding:8px 20px;border-radius:20px;margin-bottom:24px;text-transform:uppercase}
+.cover h1{font-family:'Playfair Display',serif;font-size:64px;font-weight:900;color:#fff;line-height:1.1;margin-bottom:16px}
+.cover h1 span{color:#d4a8ff}
+.cover-sub{font-size:20px;color:rgba(255,255,255,0.75);margin-bottom:40px;max-width:600px;line-height:1.6}
+.cover-stats{display:flex;gap:40px;justify-content:center;flex-wrap:wrap}
+.cover-stat .num{font-size:40px;font-weight:700;color:#d4a8ff;font-family:'Playfair Display',serif}
+.cover-stat .lbl{font-size:13px;color:rgba(255,255,255,0.6);text-transform:uppercase;letter-spacing:1px;margin-top:4px}
+.cover-footer{margin-top:60px;font-size:13px;color:rgba(255,255,255,0.4);text-transform:uppercase;letter-spacing:2px}
+.page{max-width:1000px;margin:0 auto;padding:60px 40px}
+.section{background:#fff;border-radius:16px;padding:48px;margin-bottom:32px;box-shadow:0 4px 24px rgba(0,0,0,0.06);position:relative;overflow:hidden}
+.section::before{content:'';position:absolute;top:0;left:0;right:0;height:4px;background:linear-gradient(90deg,#6a2faf,#FF9933)}
+.section-badge{display:inline-flex;align-items:center;gap:8px;background:#f5f0ff;border:1px solid #6a2faf;color:#3d1a78;font-size:12px;font-weight:600;letter-spacing:1.5px;padding:6px 14px;border-radius:12px;text-transform:uppercase;margin-bottom:20px}
+.section h2{font-family:'Playfair Display',serif;font-size:34px;color:#3d1a78;margin-bottom:16px;font-weight:700}
+.section p{color:#444;line-height:1.8;font-size:16px;margin-bottom:16px}
+.highlight-box{background:linear-gradient(135deg,#f5f0ff,#ede0ff);border-left:4px solid #6a2faf;padding:20px 24px;border-radius:0 12px 12px 0;margin:24px 0}
+.highlight-box p{margin:0;font-size:15px;color:#3d1a78;font-style:italic}
+.grid-2{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin:24px 0}
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin:24px 0}
+.stat-card{background:linear-gradient(135deg,#3d1a78,#6a2faf);color:#fff;padding:28px 24px;border-radius:14px;text-align:center}
+.stat-card .n{font-size:36px;font-weight:700;color:#d4a8ff;font-family:'Playfair Display',serif}
+.stat-card .l{font-size:13px;color:rgba(255,255,255,0.7);margin-top:6px;text-transform:uppercase;letter-spacing:0.5px}
+.initiative-card{background:#faf8ff;border:1px solid #d4b8ff;border-radius:14px;padding:24px}
+.initiative-card .icon{font-size:32px;margin-bottom:12px}
+.initiative-card h4{font-size:16px;font-weight:700;color:#3d1a78;margin-bottom:8px}
+.initiative-card p{font-size:14px;color:#555;line-height:1.6;margin:0}
+.timeline{border-left:3px solid #6a2faf;padding-left:28px;margin:24px 0}
+.timeline-item{position:relative;margin-bottom:28px}
+.timeline-item::before{content:'';position:absolute;left:-35px;top:6px;width:14px;height:14px;border-radius:50%;background:#6a2faf;border:3px solid #fff;box-shadow:0 0 0 2px #6a2faf}
+.timeline-item .year{font-size:12px;font-weight:700;color:#6a2faf;text-transform:uppercase;letter-spacing:1px}
+.timeline-item .title{font-size:16px;font-weight:600;color:#3d1a78;margin:4px 0}
+.timeline-item .desc{font-size:14px;color:#555;line-height:1.6}
+.goal-list{list-style:none;margin:16px 0}
+.goal-list li{display:flex;align-items:flex-start;gap:12px;padding:12px 0;border-bottom:1px solid #f0f0f0;font-size:15px;color:#444;line-height:1.6}
+.goal-list li::before{content:'✦';color:#6a2faf;font-size:14px;margin-top:2px;flex-shrink:0}
+.footer-strip{background:linear-gradient(90deg,#3d1a78,#6a2faf);color:rgba(255,255,255,0.6);text-align:center;padding:24px;font-size:13px;letter-spacing:1px}
+@media(max-width:700px){.grid-2,.grid-3{grid-template-columns:1fr}.cover h1{font-size:40px}}
+</style>
+</head>
+<body>
+<div class="cover">
+  <div class="cover-badge">Programme Report 2024–2047</div>
+  <div class="tricolor-bar"></div>
+  <h1>Shiksha<br><span>Unnati</span></h1>
+  <p class="cover-sub">Reimagining education in India — from foundational literacy to world-class higher education, making every Indian a skilled, curious, and empowered learner.</p>
+  <div class="cover-stats">
+    <div class="cover-stat"><div class="num">26 Cr</div><div class="lbl">School Students</div></div>
+    <div class="cover-stat"><div class="num">4.1 Cr</div><div class="lbl">Higher Ed Students</div></div>
+    <div class="cover-stat"><div class="num">NEP 2020</div><div class="lbl">Policy Foundation</div></div>
+    <div class="cover-stat"><div class="num">2047</div><div class="lbl">Target Year</div></div>
+  </div>
+  <div class="cover-footer">Viksit Bharat Development Forum 2047 • Ministry of Education</div>
+</div>
+<div class="page">
+  <div class="section">
+    <div class="section-badge">📌 Overview</div>
+    <h2>What is Shiksha Unnati?</h2>
+    <p>Shiksha Unnati is India's transformative education mission under Viksit Bharat 2047, implementing the <strong>National Education Policy (NEP) 2020</strong> — India's first education policy in 34 years. It aims to make India a global knowledge superpower by improving foundational literacy, critical thinking, vocational skills, research, and multilingual education.</p>
+    <p>India has the world's largest youth population — 600 million people under 25. Shiksha Unnati turns this demographic dividend into a knowledge-powered engine for national growth and global leadership.</p>
+    <div class="highlight-box"><p>"Education is the most powerful weapon you can use to change the world. India's youth are not just the future — they ARE the present. Shiksha Unnati invests in them." — Viksit Bharat Development Forum 2047</p></div>
+  </div>
+  <div class="section">
+    <div class="section-badge">📊 Education at a Glance</div>
+    <h2>India's Education System</h2>
+    <div class="grid-3">
+      <div class="stat-card"><div class="n">26 Cr</div><div class="l">Students in 14.9 Lakh Schools</div></div>
+      <div class="stat-card"><div class="n">4.1 Cr</div><div class="l">Higher Education Students</div></div>
+      <div class="stat-card"><div class="n">75%</div><div class="l">Gross Enrolment Ratio (Higher Ed) Target</div></div>
+      <div class="stat-card"><div class="n">1.5 Cr</div><div class="l">Teachers in Government Schools</div></div>
+      <div class="stat-card"><div class="n">23</div><div class="l">IITs Across India</div></div>
+      <div class="stat-card"><div class="n">₹1.1L Cr</div><div class="l">Education Budget FY2024-25</div></div>
+    </div>
+  </div>
+  <div class="section">
+    <div class="section-badge">🚀 Key Initiatives</div>
+    <h2>Education Transformation Programmes</h2>
+    <div class="grid-2">
+      <div class="initiative-card"><div class="icon">📚</div><h4>National Education Policy 2020</h4><p>5+3+3+4 curriculum structure, multilingual education, arts integration, no hard streams — holistic 21st-century learning.</p></div>
+      <div class="initiative-card"><div class="icon">🔢</div><h4>NIPUN Bharat (Foundational Literacy)</h4><p>Every child in Grade 3 to read, write, and do basic arithmetic by 2026–27. 7,000+ block education officers trained.</p></div>
+      <div class="initiative-card"><div class="icon">💻</div><h4>PM e-VIDYA & DIKSHA</h4><p>One Nation One Digital Education Platform. 32 DTH TV channels, 2 crore+ e-content pieces. QR codes on textbooks.</p></div>
+      <div class="initiative-card"><div class="icon">🏆</div><h4>PM SHRI Schools</h4><p>14,500+ model schools implementing NEP 2020 fully — upgraded with smart classrooms, labs, libraries, and sports.</p></div>
+      <div class="initiative-card"><div class="icon">🔬</div><h4>National Research Foundation</h4><p>₹50,000 crore over 5 years to transform Indian universities into global research powerhouses.</p></div>
+      <div class="initiative-card"><div class="icon">🎓</div><h4>Academic Bank of Credits</h4><p>Multiple entry-exit in degrees, credit transfer across institutions — flexible, student-centric higher education.</p></div>
+      <div class="initiative-card"><div class="icon">🛠️</div><h4>PM Vishwakarma Yojana</h4><p>Skilling 18 traditional crafts — carpenters, weavers, potters — with modern training, tools, and market access.</p></div>
+      <div class="initiative-card"><div class="icon">🌐</div><h4>Study in India / GIFT Cities</h4><p>Attracting global universities to India. 2 lakh foreign students by 2047. IIT campuses abroad.</p></div>
+    </div>
+  </div>
+  <div class="section">
+    <div class="section-badge">📅 Education Journey</div>
+    <h2>Key Education Milestones</h2>
+    <div class="timeline">
+      <div class="timeline-item"><div class="year">1968–1986</div><div class="title">First & Second Education Policies</div><div class="desc">Laid groundwork for universal elementary education and science focus.</div></div>
+      <div class="timeline-item"><div class="year">2009</div><div class="title">Right to Education Act</div><div class="desc">Free and compulsory education for all children aged 6–14 becomes a fundamental right.</div></div>
+      <div class="timeline-item"><div class="year">2014</div><div class="title">Beti Bachao Beti Padhao</div><div class="desc">Girl child enrolment rises to 97% at primary level — a transformative equity milestone.</div></div>
+      <div class="timeline-item"><div class="year">2020</div><div class="title">National Education Policy 2020</div><div class="desc">Most comprehensive education reform — multilingual, skill-based, flexible, and research-oriented.</div></div>
+      <div class="timeline-item"><div class="year">2022–2024</div><div class="title">NIPUN Bharat & PM SHRI</div><div class="desc">Foundational literacy mission and model school scheme cover crores of students.</div></div>
+      <div class="timeline-item"><div class="year">2024–2047</div><div class="title">Shiksha Unnati 2047</div><div class="desc">AI-enhanced classrooms, universal digital access, 10 Indian universities in global top-100.</div></div>
+    </div>
+  </div>
+  <div class="section">
+    <div class="section-badge">🎯 Vision 2047</div>
+    <h2>Goals for Viksit Bharat 2047</h2>
+    <ul class="goal-list">
+      <li>100% Gross Enrolment Ratio from pre-primary to secondary school</li>
+      <li>75% Gross Enrolment Ratio in higher education (from current 28%)</li>
+      <li>10 Indian universities ranked in global top-100</li>
+      <li>India as world's top destination for international students</li>
+      <li>100% foundational literacy and numeracy for every child completing Grade 3</li>
+      <li>AI-powered personalised learning in all government schools</li>
+      <li>Every graduate with at least one vocational skill certification</li>
+      <li>Zero gender, income, or caste gap in educational attainment</li>
+    </ul>
+  </div>
+</div>
+<div class="footer-strip">Viksit Bharat Development Forum 2047 &nbsp;•&nbsp; Shiksha Unnati Report &nbsp;•&nbsp; Ministry of Education, Government of India</div>
+</body></html>
